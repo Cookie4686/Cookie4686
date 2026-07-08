@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Email: 6733259621@student.chula.ac.th
+
 <!--
 **Cookie4686/Cookie4686** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
