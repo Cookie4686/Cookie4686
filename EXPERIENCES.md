@@ -5,7 +5,7 @@
 ### IT Personnel at Royal Thai Police (2026)
 
 - Flight Data Extraction
-  - Extract arrival, departure country from traveller's flight number to filter their human trafficking involvement risk
+  - Extracted arrival, departure country from traveller's flight number to filter their human trafficking involvement risk
   - [![python](https://skillicons.dev/icons?i=python&theme=light)](https://github.com/python/cpython)
   [![selenium](https://skillicons.dev/icons?i=selenium&theme=light)](https://github.com/seleniumhq/selenium)
 
@@ -21,9 +21,10 @@
 
 ### Software Development
 
-- [fbt-backend](https://github.com/Cookie4686/fbt-backend) (In Development)
+- fbt ([Frontend](https://github.com/Cookie4686/fbt-frontend), [Backend](https://github.com/Cookie4686/fbt-backend)) *(In Development)*
   - Accounting application with bookkeeping and reporting features
-  - [![go](https://skillicons.dev/icons?i=go&theme=light)](https://github.com/golang/go)
+  - [![svelte](https://skillicons.dev/icons?i=svelte&theme=light)](https://github.com/sveltejs/svelte)
+  [![go](https://skillicons.dev/icons?i=go&theme=light)](https://github.com/golang/go)
   [![postgresql](https://skillicons.dev/icons?i=postgresql&theme=light)](https://github.com/postgres/postgres)
   [![buf](logo/buf.svg)](https://github.com/bufbuild/buf)
   [![connectrpc](logo/connect-rpc.svg)](https://github.com/connectrpc/connect-go)
@@ -43,9 +44,9 @@ No glazing here, I know that the code I wrote back then are weird.
 
 - Coworking Space Reservation ([Frontend](https://github.com/Cookie4686/se-project-5_icl-ts-pmo), [Backend](https://github.com/Cookie4686/se-project-backend-5_icl-ts-pmo))
   - Ordinary Coworking Space Reservation App
-  - [![expressjs](https://skillicons.dev/icons?i=expressjs&theme=light)](https://github.com/expressjs/express)
-  [![react](https://skillicons.dev/icons?i=react&theme=light)](https://github.com/react/react)
+  - [![react](https://skillicons.dev/icons?i=react&theme=light)](https://github.com/react/react)
   [![nextjs](https://skillicons.dev/icons?i=nextjs&theme=light)](https://github.com/vercel/next.js/)
+  [![expressjs](https://skillicons.dev/icons?i=expressjs&theme=light)](https://github.com/expressjs/express)
   [![mongodb](https://skillicons.dev/icons?i=mongodb&theme=light)](https://github.com/mongodb/mongo)
 - [Restaurant Reservation](https://github.com/Cookie4686/fe-project-2024-2-error418)
   - Ordinary Restaurant Reservation App
@@ -56,6 +57,7 @@ No glazing here, I know that the code I wrote back then are weird.
 
 ### Programming Methodology Course
 
-- [Backpack Adventure](https://github.com/Cookie4686/fbt-backend)
-  - A game
+- [Backpack Adventure](https://github.com/Cookie4686/Backpack-Adventure)
+  - Rouge-Like Game focusing on inventory management
+  - Made by a team of 4 engineers
   - [![java](https://skillicons.dev/icons?i=java&theme=light)](https://github.com/openjdk/jdk)
