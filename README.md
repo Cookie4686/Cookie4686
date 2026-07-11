@@ -2,15 +2,15 @@
 
 I'm currently learning how stuff works and how to work stuff!
 
-## My Skills
+## [My Skills](EXPERIENCES.md)
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,php,laravel,nodejs,react,nextjs,svelte,go,python&theme=light)](EXPERIENCES.md)
+[![My Skills](https://skillicons.dev/icons?i=php,laravel,js,ts,react,nextjs,svelte,go,python&theme=light)](EXPERIENCES.md)
 
 ## Contact Information
 
 Email: <6733259621@student.chula.ac.th>
 
-## Stats
+## [Stats](https://wakatime.com/@Cookie4686)
 
 [![wakatime](https://wakatime.com/badge/user/80ab53dc-f83f-409b-8986-675fa9c14096.svg)](https://wakatime.com/@Cookie4686)
 
