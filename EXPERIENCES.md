@@ -11,7 +11,7 @@
   - ![wakatime](https://wakatime.com/badge/user/80ab53dc-f83f-409b-8986-675fa9c14096/project/f403f67f-4855-4531-8425-0bb26f6c3b79.svg)
   - [![python](https://skillicons.dev/icons?i=python&theme=light)](https://github.com/python/cpython)
     [![selenium](https://skillicons.dev/icons?i=selenium&theme=light)](https://github.com/seleniumhq/selenium)
-- Task Management Web Application
+- Immigration Record Web Application
   - Developed a immigration/repatriation management web application
   - My responsibility is to cleanup the project frontend and backend, and add small features.
   - ![wakatime](https://wakatime.com/badge/user/80ab53dc-f83f-409b-8986-675fa9c14096/project/89ba8953-6809-45f2-985d-b5810584222a.svg)
