@@ -1,10 +1,10 @@
 # Hi there 👋
 
-I'm currently learning how stuff works and how to work stuff!
+Learning how stuff works and how to work stuff!
 
 ## [My Skills](EXPERIENCES.md)
 
-[![My Skills](https://skillicons.dev/icons?i=php,laravel,js,ts,react,nextjs,svelte,go,python&theme=light)](EXPERIENCES.md)
+[![My Skills](https://skillicons.dev/icons?i=php,laravel,js,ts,react,nextjs,svelte,go,python,mysql,postgresql,mongodb&theme=light)](EXPERIENCES.md)
 
 ## Contact Information
 
